@@ -2,7 +2,7 @@
 # https://www.fastly.com/documentation/reference/compute/fastly-toml
 
 authors = [""]
-cloned_from = "https://github.com/fastly/compute-starter-kit-javascript-empty"
+cloned_from = "https://github.com/fastly/compute-starter-kits/tree/main/starter-kits/javascript/empty"
 description = ""
 language = "javascript"
 manifest_version = 3

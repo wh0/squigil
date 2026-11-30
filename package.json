@@ -9,7 +9,7 @@
 		"@fastly/cli": "^17.2.0"
 	},
 	"scripts": {
-		"build": "js-compute-runtime --module-mode ./src/index.js ./bin/main.wasm",
+		"build": "js-compute-runtime ./src/index.js ./bin/main.wasm",
 		"start": "fastly compute serve",
 		"deploy": "fastly compute publish"
 	}
