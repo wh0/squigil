@@ -78,7 +78,7 @@
    	...,
    }
    ```
-   See the code [src/index.js:65](../src/index.js#L65) in case this gets out of date.
+   See the code [src/index.js:77](../src/index.js#L77) in case this gets out of date.
 1. Now you should be able to go to e.g. `https://<SUBDOMAIN>.edgecompute.app/info/~/` and see some JSON.
 
 ## Running some code as the admin

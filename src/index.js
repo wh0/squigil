@@ -2,10 +2,12 @@
 
 import * as fastlyAcl from 'fastly:acl';
 import * as fastlyBackend from 'fastly:backend';
+import * as fastlyBody from 'fastly:body';
 import * as fastlyCache from 'fastly:cache';
 import * as fastlyCacheOverride from 'fastly:cache-override';
 import * as fastlyCompute from 'fastly:compute';
 import * as fastlyConfigStore from 'fastly:config-store';
+import * as fastlyDebug from 'fastly:debug';
 import * as fastlyDevice from 'fastly:device';
 import * as fastlyDictionary from 'fastly:dictionary';
 import * as fastlyEdgeRateLimiter from 'fastly:edge-rate-limiter';
@@ -14,18 +16,24 @@ import * as fastlyExperimental from 'fastly:experimental';
 import * as fastlyFanout from 'fastly:fanout';
 import * as fastlyGeolocation from 'fastly:geolocation';
 import * as fastlyHTMLRewriter from 'fastly:html-rewriter';
+import * as fastlyImageOptimizer from 'fastly:image-optimizer';
 import * as fastlyKVStore from 'fastly:kv-store';
 import * as fastlyLogger from 'fastly:logger';
+import * as fastlyRuntime from 'fastly:runtime';
 import * as fastlySecretStore from 'fastly:secret-store';
+import * as fastlySecurity from 'fastly:security';
+import * as fastlyShielding from 'fastly:shielding';
 import * as fastlyWebsocket from 'fastly:websocket';
 
 const builtinModules = {
 	fastlyAcl,
 	fastlyBackend,
+	fastlyBody,
 	fastlyCache,
 	fastlyCacheOverride,
 	fastlyCompute,
 	fastlyConfigStore,
+	fastlyDebug,
 	fastlyDevice,
 	fastlyDictionary,
 	fastlyEdgeRateLimiter,
@@ -34,9 +42,13 @@ const builtinModules = {
 	fastlyFanout,
 	fastlyGeolocation,
 	fastlyHTMLRewriter,
+	fastlyImageOptimizer,
 	fastlyKVStore,
 	fastlyLogger,
+	fastlyRuntime,
 	fastlySecretStore,
+	fastlySecurity,
+	fastlyShielding,
 	fastlyWebsocket,
 };
 
